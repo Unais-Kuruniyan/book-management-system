@@ -1,0 +1,8 @@
+public enum Genre {
+    FICTION,
+    SCIENCE,
+    HISTORY,
+    TECHNOLOGY,
+    BIOGRAPHY,
+    FANTASY
+}
